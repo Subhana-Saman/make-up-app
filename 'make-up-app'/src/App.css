@@ -1,0 +1,100 @@
+/* ============================
+   App.css (Normal CSS)
+   ============================ */
+
+.page {
+  font-family: Arial, sans-serif;
+  background: #fff6f9;
+}
+
+.hero {
+  min-height: 100vh;   /* 👈 FULL SCREEN HEIGHT */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: white;
+}
+
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.hero-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #ff6f91;
+  cursor: pointer;
+}
+
+.products {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #666;
+}
+
+.price {
+  color: #ff6f91;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.card-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff6f91;
+  color: white;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #ffe4ec;
+}
